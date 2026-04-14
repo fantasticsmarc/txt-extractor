@@ -1,0 +1,39 @@
+# TXT Extractor
+
+TXT Extractor is a lightweight Python project for reading, extracting, and processing plain text file content.
+
+It is designed as a simple utility project and can serve as a base for larger text-processing workflows.
+
+## Features
+- Read text files
+- Extract raw content
+- Simple project structure
+- Easy to customize and extend
+
+## Requirements
+- Python 3.10 or newer recommended
+
+## Installation
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+```bash
+python main.py
+```
+
+## Use cases
+- Quick text inspection
+- Text preprocessing
+- Educational scripting
+- Building blocks for larger automation workflows
+
+## Future improvements
+- Drag and drop support
+- Batch text processing
+- Export options
+- Search and filtering tools
+
+## License
+Add a license file if you plan to distribute or reuse this project publicly.
