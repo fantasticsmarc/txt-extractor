@@ -22,6 +22,7 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+Or execute txt-extractor.exe without needing python or libraries
 
 ## Use cases
 - Quick text inspection
@@ -36,4 +37,4 @@ python main.py
 - Search and filtering tools
 
 ## License
-Add a license file if you plan to distribute or reuse this project publicly.
+MIT License
