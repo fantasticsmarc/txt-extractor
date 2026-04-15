@@ -3,6 +3,11 @@
 TXT Extractor is a lightweight Python project for reading, extracting, and processing plain text file content.
 
 It is designed as a simple utility project and can serve as a base for larger text-processing workflows.
+<br>
+<br>
+<img align="left" alt="Python" width="50px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/>
+<br>
+<br>
 
 ## Features
 - Read text files
