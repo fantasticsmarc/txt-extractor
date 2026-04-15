@@ -36,10 +36,10 @@ Or execute txt-extractor.exe without needing python or libraries
 - Building blocks for larger automation workflows
 
 ## Future improvements
-- Drag and drop support
-- Batch text processing
-- Export options
-- Search and filtering tools
+- [ ] Drag and drop support
+- [ ] Batch text processing
+- [ ] Export options
+- [ ] Search and filtering tools
 
 ## License
 MIT License
